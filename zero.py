@@ -1,0 +1,17 @@
+import RPi.GPIO as RPI
+import time
+GPIO.setmode(GPIO.BCM)
+
+# gpio input setup
+
+INPUT_TOUCH_SENSOR=17
+OUTPUT_TRIGGER_PIN=16
+INPUT_ECHO_PIN=12
+
+GPI.SETUP(INPUT_TOUCH_SENSOR,GPI.IN)
+GPI.SETUP(OUTPUT_TRIGGER_PIN,GPI.OUT)
+GPI.SETUP(IPPUT_ECHO_PIN,GPI.IN)
+
+print ('system ready touch the sensor')
+
+if(GPI.input)
